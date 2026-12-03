@@ -1,0 +1,55 @@
+.how-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.how {
+  flex: 1;
+}
+
+.right {
+  flex: 1;
+  max-width: 480px;
+}
+
+@media (max-width: 768px) {
+  .how-section {
+    flex-direction: column;
+  }
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.step-content {
+  grid-column: 1 / -1;
+}
+.how-section,
+.how-section h1,
+.how-section h2,
+.how-section p,
+.how-section .step-content * {
+  color: #fff;
+}
+
+.how-section .step h2 button {
+  width: 100%;
+  padding: 14px;
+  color: #dbeafe;
+  text-align: left;
+  background: rgba(96, 165, 250, 0.12);
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.how-section .step h2 button:hover,
+.how-section .step h2 button[aria-expanded="true"] {
+  background: rgba(96, 165, 250, 0.28);
+  border-color: #60a5fa;
+}

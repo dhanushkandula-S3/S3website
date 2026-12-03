@@ -1,0 +1,88 @@
+.contact {
+  box-sizing: border-box;
+  width: min(100% - 40px, 720px);
+  margin: 40px auto;
+  padding: clamp(24px, 5vw, 40px);
+  color: #dbeafe;
+  background: linear-gradient(
+    145deg,
+    rgba(30, 58, 86, 0.8),
+    rgba(8, 20, 35, 0.95)
+  );
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  border-radius: 22px;
+}
+
+.contact h1 {
+  margin: 0 0 8px;
+  color: #f1f5f9;
+  font-size: clamp(2rem, 5vw, 2.5rem);
+}
+
+.contact > p {
+  margin-bottom: 24px;
+  color: #a9bdd1;
+}
+
+.contact form {
+  display: grid;
+  gap: 18px;
+}
+
+.contact label {
+  display: grid;
+  gap: 8px;
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.contact input,
+.contact textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  color: #e2e8f0;
+  background: rgba(8, 20, 35, 0.75);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  border-radius: 10px;
+  font: inherit;
+}
+
+.contact textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.contact button {
+  justify-self: start;
+  padding: 12px 22px;
+  color: #0b1c2d;
+  background: #9bd8ff;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #b6e4ff;
+}
+.contact-status {
+  min-height: 1.5em;
+  font-size: 14px;
+}
+
+.contact-status.success {
+  color: #86efac;
+}
+
+.contact-status.error {
+  color: #fca5a5;
+}
